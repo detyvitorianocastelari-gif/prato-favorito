@@ -1,0 +1,146 @@
+
+
+   <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Aldete</title>
+</head>
+<body>
+
+<h1>Aldete</h1>
+
+<p>
+Sou aluna do curso técnico em informática, tenho 43 anos, tenho deficiência visual e amo estudar.
+</p>
+
+<!-- Linha horizontal -->
+<hr>
+
+<!-- Título solicitado -->
+<h2>Histórico Acadêmico</h2>
+
+<p>
+Atualmente curso o Técnico em Informática. Até o momento, estou focada nesse curso e buscando aprender cada vez mais sobre tecnologia e programação.
+</p>
+
+<h3>Linguagens estudadas no módulo passado</h3>
+<ul>
+    <li>
+        <strong>Linguagem C:</strong> nível básico. Utilizada para desenvolver programas simples, como leitura de dados e verificação de números pares ou ímpares.
+    </li>
+    <li>
+        <strong>C++:</strong> nível básico. Aplicada em exercícios com vetores, cálculos e lógica de programação.
+    </li>
+</ul>
+
+<h3>Linguagens estudadas neste módulo</h3>
+<ul>
+    <li>
+        <strong>HTML:</strong> nível básico/intermediário. Utilizado na criação de páginas web, como esta.
+    </li>
+    <li>
+        <strong>CSS:</strong> nível básico. Usado para estilizar páginas, definindo cores, fontes e organização do conteúdo.
+    </li>
+</ul>
+
+<h3>Nível de conhecimento atual</h3>
+<p>
+Atualmente possuo conhecimento básico nas linguagens estudadas, sendo capaz de criar páginas simples e desenvolver pequenos programas.
+</p>
+
+</body>
+</html>
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldete Vitoriano</title>
+</head>
+<body>
+
+    <h1>Aldete Vitoriano</h1>
+    <p>Sou aluna do curso técnico em informática, tenho 43 anos, tenho deficiência visual e amo estudar.</p>
+
+    <!-- Linha horizontal -->
+    <hr>
+
+    <!-- Novo título -->
+    <h2>Histórico Acadêmico</h2>
+
+    <p>
+        Atualmente estou cursando o Técnico em Informática. Além disso, estou sempre buscando aprender mais por meio de estudos e práticas relacionadas à tecnologia.
+    </p>
+
+    <h3>Linguagens estudadas no módulo passado</h3>
+    <p>
+        No módulo passado, estudei linguagens como:
+        <br><br>
+        <b>HTML:</b> Nível básico. Utilizo para criar páginas simples, como este portfólio.
+        <br>
+        <b>C:</b> Nível básico. Já desenvolvi programas simples como verificação de número par ou ímpar e entrada de dados.
+        <br>
+        <b>C++:</b> Nível básico. Trabalhei com vetores, cálculos e exibição de dados na tela.
+    </p>
+
+    <h3>Linguagens estudadas neste módulo</h3>
+    <p>
+        Neste módulo estou aprendendo:
+        <br><br>
+        <b>HTML (continuação):</b> Aprimorando a criação de páginas web.
+        <br>
+        <b>POO (Programação Orientada a Objetos):</b> Entendendo conceitos como classes, objetos, atributos e métodos.
+    </p>
+
+    <h3>Nível de conhecimento atual</h3>
+    <p>
+        Atualmente meu nível é básico, mas em constante evolução. Já consigo entender a lógica de programação, criar páginas simples em HTML e desenvolver pequenos programas em C e C++.
+    </p>
+
+</body>
+</html>
+
+-----------------------------------------------------
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Aldete</title>
+</head>
+<body>
+
+<h1>Aldete</h1>
+<p>Sou aluna do curso técnico em informática, tenho 43 anos, tenho deficiência visual e amo estudar.</p>
+
+<hr>
+
+<h2>Prato Favorito</h2>
+<p>Meu prato favorito é lasanha. Eu gosto de comer principalmente no almoço de domingo em casa com a família.</p>
+
+<hr>
+
+<h2>Modo de Preparo</h2>
+
+<h3>Ingredientes:</h3>
+<ul>
+    <li>Massa de lasanha</li>
+    <li>Carne moída</li>
+    <li>Molho de tomate</li>
+    <li>Queijo</li>
+    <li>Presunto</li>
+    <li>Sal e temperos a gosto</li>
+</ul>
+
+<h3>Modo de preparo:</h3>
+<p>
+Cozinhe a carne moída com temperos e adicione o molho de tomate. 
+Em um refratário, faça camadas de massa, carne, presunto e queijo. 
+Repita as camadas e finalize com queijo por cima. 
+Leve ao forno até o queijo derreter e dourar. Depois é só servir.
+</p>
+
+</body>
+</html>
